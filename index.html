@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Binay Limbu's Home Page</title>
+  <style>
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 0 20px;
+      color: #000000;
+      line-height: 1.5;
+    }
+    h1 {
+      text-align: center;
+      color: #551A8B; /* Purple header color from the example */
+      font-size: 28px;
+      margin-bottom: 40px;
+    }
+    .container {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 40px;
+    }
+    .left-column {
+      flex: 1;
+      font-size: 15px;
+    }
+    .right-column img {
+      max-width: 320px;
+      height: auto;
+    }
+    .links {
+      margin-top: 30px;
+      font-size: 16px;
+      font-weight: bold;
+    }
+    .links p {
+      margin: 14px 0;
+    }
+    a {
+      color: #551A8B;
+      text-decoration: underline;
+    }
+    /* Makes it look good on mobile phones too */
+    @media (max-width: 700px) {
+      .container {
+        flex-direction: column;
+      }
+      .right-column img {
+        max-width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Binay Limbu</h1>
+
+  <div class="container">
+    <div class="left-column">
+      <p>
+        Graduate Student in Physics<br>
+        Central Department of Physics<br>
+        Tribhuvan University<br>
+        Kirtipur, Nepal
+      </p>
+
+      <p>
+        <strong>Email:</strong> binaylimbu499 at gmail.com
+      </p>
+
+      <p>
+        I am a computational condensed matter physicist. I study low-dimensional quantum materials, phonon-mediated superconductivity in MXene monolayers, and thermoelectric transport properties using first-principles calculations.
+      </p>
+
+      <div class="links">
+        <p><a href="cv.pdf">Curriculum Vitae (CV)</a></p>
+        <p><a href="#">My Research & Projects</a></p>
+        <p><a href="#">My Publications</a></p>
+        <p><a href="https://scholar.google.com/citations?hl=en&user=_Bo1F2EAAAAJ">Google Scholar page</a></p>
+        <p><a href="https://github.com">GitHub Profile</a></p>
+      </div>
+    </div>
+
+    <div class="right-column">
+      <img src="profile.jpg" alt="Profile Photo">
+    </div>
+  </div>
+
+</body>
+</html>
