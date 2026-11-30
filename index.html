@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Binay Limbu's Home Page</title>
   <style>
     body {
@@ -14,7 +15,7 @@
     }
     h1 {
       text-align: center;
-      color: #551A8B; /* Purple header color from the example */
+      color: #551A8B;
       font-size: 28px;
       margin-bottom: 40px;
     }
@@ -29,8 +30,9 @@
       font-size: 15px;
     }
     .right-column img {
-      max-width: 320px;
+      max-width: 300px;
       height: auto;
+      border-radius: 4px;
     }
     .links {
       margin-top: 30px;
@@ -44,13 +46,16 @@
       color: #551A8B;
       text-decoration: underline;
     }
-    /* Makes it look good on mobile phones too */
+    a:hover {
+      opacity: 0.8;
+    }
     @media (max-width: 700px) {
       .container {
-        flex-direction: column;
+        flex-direction: column-reverse;
+        align-items: center;
       }
       .right-column img {
-        max-width: 100%;
+        max-width: 240px;
       }
     }
   </style>
@@ -69,7 +74,7 @@
       </p>
 
       <p>
-        <strong>Email:</strong> binaylimbu499@gmail.com
+        <strong>Email:</strong> <a href="mailto:binaylimbu499@gmail.com">binaylimbu499@gmail.com</a>
       </p>
 
       <p>
@@ -77,16 +82,16 @@
       </p>
 
       <div class="links">
-        <p><a href="cv.pdf">Curriculum Vitae (CV)</a></p>
-        <p><a href="#">My Research & Projects</a></p>
-        <p><a href="#">My Publications</a></p>
-        <p><a href="https://scholar.google.com/citations?hl=en&user=_Bo1F2EAAAAJ">Google Scholar page</a></p>
-        <p><a href="https://github.com">GitHub Profile</a></p>
+        <p><a href="cv.pdf" target="_blank" rel="noopener">Curriculum Vitae (CV)</a></p>
+        <p><a href="research.html">My Research &amp; Projects</a></p>
+        <p><a href="publications.html">My Publications</a></p>
+        <p><a href="https://google.com" target="_blank" rel="noopener">Google Scholar page</a></p>
+        <p><a href="https://github.com" target="_blank" rel="noopener">GitHub Profile</a></p>
       </div>
     </div>
 
     <div class="right-column">
-      <img src="profile.jpg" alt="Profile Photo">
+      <img src="profile.jpg" alt="Photo of Binay Limbu">
     </div>
   </div>
 
